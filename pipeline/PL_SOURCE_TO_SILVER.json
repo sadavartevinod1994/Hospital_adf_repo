@@ -152,6 +152,10 @@
 			"source_system": {
 				"type": "string",
 				"defaultValue": "azure_sql"
+			},
+			"adf_run_id": {
+				"type": "string",
+				"defaultValue": "a3"
 			}
 		},
 		"variables": {
