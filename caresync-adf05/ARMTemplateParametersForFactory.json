@@ -1,0 +1,36 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "caresync-adf05"
+		},
+		"LS_ADLS_properties_typeProperties_url": {
+			"value": "https://caresyncproject058.dfs.core.windows.net/"
+		},
+		"LS_AzureDatabricks_properties_typeProperties_existingClusterId": {
+			"value": "1211-105342-77rkac2g"
+		},
+		"LS_AzureKeyVault_properties_typeProperties_baseUrl": {
+			"value": "https://caresync-keyvault05.vault.azure.net/"
+		},
+		"LS_AzureSqlDatabase_properties_typeProperties_server": {
+			"value": "hospitalsql.database.windows.net"
+		},
+		"LS_AzureSqlDatabase_properties_typeProperties_database": {
+			"value": "free-sql-CareSync"
+		},
+		"LS_AzureSqlDatabase_properties_typeProperties_userName": {
+			"value": "Vinod"
+		},
+		"LS_MySQL_properties_typeProperties_server": {
+			"value": "hospitalsql.database.windows.net"
+		},
+		"LS_MySQL_properties_typeProperties_database": {
+			"value": "free-sql-CareSync"
+		},
+		"LS_MySQL_properties_typeProperties_userName": {
+			"value": "Vinod"
+		}
+	}
+}
