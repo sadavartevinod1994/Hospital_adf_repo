@@ -1,0 +1,12 @@
+{
+	"name": "caresync-adf05",
+	"properties": {
+		"globalParameters": {
+			"email_receipent": {
+				"type": "string",
+				"value": "sadavarte.vinod@gmail.com"
+			}
+		}
+	},
+	"location": "australiaeast"
+}
